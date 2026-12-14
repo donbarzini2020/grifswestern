@@ -1,0 +1,25 @@
+// Shirt list for product.html. Each shirt's page is product.html?id=<id>.
+// images: add more photos to a shirt's list and the gallery arrows appear.
+// isNew: true shows the orange NEW! badge.
+window.GRIFS_PRODUCTS = [
+  // Men's
+  { id: 'vaquero-grey',       store: 'men', name: 'Vaquero Signature Printed Shirts - Grey',        price: 44.99,  images: ['product-images/grey.png'] },
+  { id: 'vaquero-light-brown',store: 'men', name: 'Vaquero Signature Printed Shirts - Light Brown', price: 164.99, images: ['product-images/lightbrown.png'] },
+  { id: 'vaquero-charcoal',   store: 'men', name: 'Vaquero Signature Printed Shirts - Charcoal',    price: 149.99, images: ['product-images/charcoal.png'] },
+  { id: 'vaquero-white',      store: 'men', name: 'Vaquero Signature Printed Shirts - White',       price: 69.99,  images: ['product-images/white.png'] },
+  { id: 'vaquero-black',      store: 'men', name: 'Vaquero Signature Printed Shirts - Black',       price: 64.99,  images: ['product-images/black.png'] },
+  { id: 'vaquero-burgundy',   store: 'men', name: 'Vaquero Signature Printed Shirts - Burgundy',    price: 34.99,  images: ['product-images/burgundy.png'] },
+  { id: 'vaquero-brown',      store: 'men', name: 'Vaquero Signature Printed Shirts - Brown',       price: 54.99,  images: ['product-images/brown.png'] },
+  { id: 'vaquero-light-gray', store: 'men', name: 'Vaquero Signature Printed Shirts - Light Gray',  price: 54.99,  images: ['product-images/lightgray.png'] },
+  { id: 'vaquero-ocean-blue', store: 'men', name: 'Vaquero Signature Printed Shirts - Ocean Blue',  price: 54.99,  images: ['product-images/oceanblue.png'] },
+  // Women's
+  { id: 'ariat-tint-nina',          store: 'women', name: 'Ariat Tint Nina Western Shirt - Black',                        price: 74.99, images: ['product-images/ariatnina.avif'] },
+  { id: 'wrangler-lainey-wilson',   store: 'women', name: 'Wrangler Lainey Wilson Shirt - Rose Gold',                     price: 76.99, images: ['product-images/laineywilson.avif'] },
+  { id: 'ariat-stretch-tan',        store: 'women', name: 'Ariat Stretch Shirt - Tan',                                    price: 59.99, images: ['product-images/ariatstretch.avif'] },
+  { id: 'ariat-emma-denim',         store: 'women', name: 'Ariat Emma Denim Top - Dark Blue',                             price: 54.99, images: ['product-images/ariatemma.avif'] },
+  { id: 'ariat-cayo-aztec',         store: 'women', name: 'Ariat Cayo Aztec Shirt - Blue',                                price: 59.99, images: ['product-images/ariataztec.avif'] },
+  { id: 'ariat-coastal',            store: 'women', name: 'Ariat Coastal Button Up Shirt - White and Blue Striped',       price: 54.99, images: ['product-images/ariatcoastal.avif'] },
+  { id: 'wrangler-folk-snap',       store: 'women', name: 'Wrangler Lainey Wilson Folk Snap Shirt - Black Floral Print', price: 74.99, images: ['product-images/wranglerfolk.avif'] },
+  { id: 'ariat-billie-jean-canyon', store: 'women', name: 'Ariat Billie Jean Canyon Shirt - Maroon',                      price: 69.99, images: ['product-images/billiejean.avif'] },
+  { id: 'ariat-billie-jean-chambray',store: 'women', name: 'Ariat Billie Jean Western Shirt - Chambray',                 price: 64.99, images: ['product-images/ariatchambray.avif'] }
+];
