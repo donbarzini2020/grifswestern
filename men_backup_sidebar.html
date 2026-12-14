@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Men&rsquo;s | Grifs Western</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&family=Cinzel:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="index.html" class="logo">
+      <img src="logo.jpg" alt="Grifs Western" class="logo-mark">
+    </a>
+
+    <div class="nav-menu">
+      <a href="#" class="icon-link mobile-account-link" aria-label="Account">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>
+        <span>Account</span>
+      </a>
+      <nav class="nav-row">
+        <a href="#" class="nav-link has-dropdown">Cowboy Hats</a>
+        <a href="#" class="nav-link has-dropdown">Western Boots</a>
+        <a href="men.html" class="nav-link has-dropdown">Mens</a>
+        <a href="women.html" class="nav-link has-dropdown">Womens</a>
+      </nav>
+      <nav class="nav-row nav-row-secondary">
+        <a href="styleroundup.html" class="nav-link">The Style Roundup</a>
+        <a href="events.html" class="nav-link">Events</a>
+        <a href="giftcards.html" class="nav-link">Gift Cards</a>
+      </nav>
+    </div>
+
+    <div class="nav-icons">
+      <a href="#" class="icon-link icon-account" aria-label="Account">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>
+      </a>
+      <a href="#" class="icon-link" aria-label="Search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+      </a>
+      <a href="#" class="icon-link" aria-label="Cart">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 6h2l2.4 12.2a2 2 0 0 0 2 1.8h8.2a2 2 0 0 0 2-1.6L21 9H6"/><circle cx="10" cy="21" r="1"/><circle cx="18" cy="21" r="1"/></svg>
+      </a>
+    </div>
+
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <section class="events-banner">
+    <h1><img src="mensbanner-web.webp" width="2172" height="203" alt="Men&rsquo;s"></h1>
+  </section>
+
+  <section class="shop-toolbar">
+    <div class="view-toggle">
+      <span class="view-toggle-label">View as</span>
+      <button class="view-btn active" data-view="grid" aria-label="Grid view">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+      </button>
+      <button class="view-btn" data-view="list" aria-label="List view">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg>
+      </button>
+    </div>
+
+    <button class="filters-toggle" id="filtersToggle" aria-expanded="false" aria-controls="shopSidebar">
+      <span>Filters</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+    </button>
+
+    <p class="product-count"><span id="productCount">12</span> Products</p>
+
+    <div class="sort-control">
+      <select id="sort-select" aria-label="Sort products">
+        <option>Newest First</option>
+        <option>Price: Low to High</option>
+        <option>Price: High to Low</option>
+        <option>Best Selling</option>
+        <option>Alphabetical: A-Z</option>
+      </select>
+    </div>
+  </section>
+
+  <div class="shop-layout">
+    <aside class="shop-sidebar" id="shopSidebar">
+
+      <div class="filter-group">
+        <button class="filter-heading" aria-expanded="true">
+          <span>Category</span>
+          <svg class="filter-caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <ul class="filter-list">
+          <li><a href="#">Cowboy Hats <span>(14)</span></a></li>
+          <li><a href="#">Western Boots <span>(22)</span></a></li>
+          <li><a href="#">Shirts <span>(31)</span></a></li>
+          <li><a href="#">Accessories <span>(18)</span></a></li>
+          <li><a href="#">Belts <span>(9)</span></a></li>
+        </ul>
+      </div>
+
+      <div class="filter-group">
+        <button class="filter-heading" aria-expanded="true">
+          <span>Shop For</span>
+          <svg class="filter-caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <ul class="filter-list">
+          <li><a href="men.html" class="active">Men <span>(94)</span></a></li>
+          <li><a href="women.html">Women <span>(10)</span></a></li>
+          <li><a href="#">Kids <span>(1)</span></a></li>
+        </ul>
+      </div>
+
+      <div class="filter-group">
+        <button class="filter-heading" aria-expanded="true">
+          <span>Popular Categories</span>
+          <svg class="filter-caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <ul class="filter-list">
+          <li><a href="#">Apparel <span>(107)</span></a></li>
+          <li><a href="#">Footwear <span>(58)</span></a></li>
+          <li><a href="#">Leather Goods <span>(23)</span></a></li>
+        </ul>
+      </div>
+
+      <div class="filter-group">
+        <button class="filter-heading" aria-expanded="true">
+          <span>Price</span>
+          <svg class="filter-caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <ul class="filter-list">
+          <li><a href="#">Under $50 <span>(21)</span></a></li>
+          <li><a href="#">$50 - $100 <span>(64)</span></a></li>
+          <li><a href="#">$100 - $200 <span>(38)</span></a></li>
+          <li><a href="#">$200+ <span>(9)</span></a></li>
+        </ul>
+      </div>
+
+    </aside>
+
+    <main class="shop-main">
+      <div class="product-grid" id="productGrid">
+
+        <article class="product-card">
+          <a href="#" class="product-image-link"><img src="product-images/vaquero.jpg" alt="Vaquero Signature Boots" class="product-image"></a>
+          <h3 class="product-title"><a href="#">Vaquero Signature Boots</a></h3>
+          <p class="product-brand">GRIFS WESTERN</p>
+          <p class="product-price">$89.99</p>
+          <span class="product-swatch" style="background-image:url('product-images/vaquero.jpg')"></span>
+        </article>
+
+        <article class="product-card">
+          <a href="#" class="product-image-link"><img src="product-images/widetoe.jpg" alt="Vaquero Wide Toe Boots" class="product-image"></a>
+          <h3 class="product-title"><a href="#">Vaquero Wide Toe Boots</a></h3>
+          <p class="product-brand">GRIFS WESTERN</p>
+          <p class="product-price">$74.99</p>
+          <span class="product-swatch" style="background-image:url('product-images/widetoe.jpg')"></span>
+        </article>
+
+        <article class="product-card">
+          <a href="#" class="product-image-link"><img src="product-images/rodeotoe.jpg" alt="Vaquero Rodeo Toe Boots" class="product-image"></a>
+          <h3 class="product-title"><a href="#">Vaquero Rodeo Toe Boots</a></h3>
+          <p class="product-brand">GRIFS WESTERN</p>
+          <p class="product-price">$189.99</p>
+          <span class="product-swatch" style="background-image:url('product-images/rodeotoe.jpg')"></span>
+        </article>
+
+        <article class="product-card">
+          <a href="#" class="product-image-link"><img src="product-images/sniptoe.jpg" alt="Vaquero Snip Toe Boots" class="product-image"></a>
+          <h3 class="product-title"><a href="#">Vaquero Snip Toe Boots</a></h3>
+          <p class="product-brand">GRIFS WESTERN</p>
+          <p class="product-price">$59.99</p>
+          <span class="product-swatch" style="background-image:url('product-images/sniptoe.jpg')"></span>
+        </article>
+
+        <article class="product-card">
+          <a href="#" class="product-image-link"><img src="product-images/dubaitoe.jpg" alt="Vaquero Dubai Toe Boots" class="product-image"></a>
+          <h3 class="product-title"><a href="#">Vaquero Dubai Toe Boots</a></h3>
+          <p class="product-brand">GRIFS WESTERN</p>
+          <p class="product-price">$54.99</p>
+          <span class="product-swatch" style="background-image:url('product-images/dubaitoe.jpg')"></span>
+        </article>
+
+        <article class="product-card">
+          <a href="#" class="product-image-link"><img src="product-images/jtoe.jpg" alt="Vaquero J-toe Boots" class="product-image"></a>
+          <h3 class="product-title"><a href="#">Vaquero J-toe Boots</a></h3>
+          <p class="product-brand">GRIFS WESTERN</p>
+          <p class="product-price">$39.99</p>
+          <span class="product-swatch" style="background-image:url('product-images/jtoe.jpg')"></span>
+        </article>
+
+        <article class="product-card">
+          <a href="#" class="product-image-link"><img src="product-images/grey.png" alt="Vaquero Signature Printed Shirts - Grey" class="product-image"></a>
+          <h3 class="product-title"><a href="#">Vaquero Signature Printed Shirts - Grey</a></h3>
+          <p class="product-brand">GRIFS WESTERN</p>
+          <p class="product-price">$44.99</p>
+          <span class="product-swatch" style="background-image:url('product-images/grey.png')"></span>
+        </article>
+
+        <article class="product-card">
+          <a href="#" class="product-image-link"><img src="product-images/lightbrown.png" alt="Vaquero Signature Printed Shirts - Light Brown" class="product-image"></a>
+          <h3 class="product-title"><a href="#">Vaquero Signature Printed Shirts - Light Brown</a></h3>
+          <p class="product-brand">GRIFS WESTERN</p>
+          <p class="product-price">$164.99</p>
+          <span class="product-swatch" style="background-image:url('product-images/lightbrown.png')"></span>
+        </article>
+
+        <article class="product-card">
+          <a href="#" class="product-image-link"><img src="product-images/charcoal.png" alt="Vaquero Signature Printed Shirts - Charcoal" class="product-image"></a>
+          <h3 class="product-title"><a href="#">Vaquero Signature Printed Shirts - Charcoal</a></h3>
+          <p class="product-brand">GRIFS WESTERN</p>
+          <p class="product-price">$149.99</p>
+          <span class="product-swatch" style="background-image:url('product-images/charcoal.png')"></span>
+        </article>
+
+        <article class="product-card">
+          <a href="#" class="product-image-link"><img src="product-images/white.png" alt="Vaquero Signature Printed Shirts - White" class="product-image"></a>
+          <h3 class="product-title"><a href="#">Vaquero Signature Printed Shirts - White</a></h3>
+          <p class="product-brand">GRIFS WESTERN</p>
+          <p class="product-price">$69.99</p>
+          <span class="product-swatch" style="background-image:url('product-images/white.png')"></span>
+        </article>
+
+        <article class="product-card">
+          <a href="#" class="product-image-link"><img src="product-images/black.png" alt="Vaquero Signature Printed Shirts - Black" class="product-image"></a>
+          <h3 class="product-title"><a href="#">Vaquero Signature Printed Shirts - Black</a></h3>
+          <p class="product-brand">GRIFS WESTERN</p>
+          <p class="product-price">$64.99</p>
+          <span class="product-swatch" style="background-image:url('product-images/black.png')"></span>
+        </article>
+
+        <article class="product-card">
+          <a href="#" class="product-image-link"><img src="product-images/burgundy.png" alt="Vaquero Signature Printed Shirts - Burgundy" class="product-image"></a>
+          <h3 class="product-title"><a href="#">Vaquero Signature Printed Shirts - Burgundy</a></h3>
+          <p class="product-brand">GRIFS WESTERN</p>
+          <p class="product-price">$34.99</p>
+          <span class="product-swatch" style="background-image:url('product-images/burgundy.png')"></span>
+        </article>
+
+        <article class="product-card">
+          <a href="#" class="product-image-link"><img src="product-images/brown.png" alt="Vaquero Signature Printed Shirts - Brown" class="product-image"></a>
+          <h3 class="product-title"><a href="#">Vaquero Signature Printed Shirts - Brown</a></h3>
+          <p class="product-brand">GRIFS WESTERN</p>
+          <p class="product-price">$54.99</p>
+          <span class="product-swatch" style="background-image:url('product-images/brown.png')"></span>
+        </article>
+
+        <article class="product-card">
+          <a href="#" class="product-image-link"><img src="product-images/lightgray.png" alt="Vaquero Signature Printed Shirts - Light Gray" class="product-image"></a>
+          <h3 class="product-title"><a href="#">Vaquero Signature Printed Shirts - Light Gray</a></h3>
+          <p class="product-brand">GRIFS WESTERN</p>
+          <p class="product-price">$54.99</p>
+          <span class="product-swatch" style="background-image:url('product-images/lightgray.png')"></span>
+        </article>
+
+        <article class="product-card">
+          <a href="#" class="product-image-link"><img src="product-images/oceanblue.png" alt="Vaquero Signature Printed Shirts - Ocean Blue" class="product-image"></a>
+          <h3 class="product-title"><a href="#">Vaquero Signature Printed Shirts - Ocean Blue</a></h3>
+          <p class="product-brand">GRIFS WESTERN</p>
+          <p class="product-price">$54.99</p>
+          <span class="product-swatch" style="background-image:url('product-images/oceanblue.png')"></span>
+        </article>
+
+        <article class="product-card">
+          <a href="#" class="product-image-link"><img src="product-images/ariattriplestitch.avif" alt="Ariat Triple Stitched Leather Belt" class="product-image"></a>
+          <h3 class="product-title"><a href="#">Ariat Triple Stitched Leather Belt</a></h3>
+          <p class="product-brand">GRIFS WESTERN</p>
+          <p class="product-price">$47.99</p>
+          <span class="product-swatch" style="background-image:url('product-images/ariattriplestitch.avif')"></span>
+        </article>
+
+        <article class="product-card">
+          <a href="#" class="product-image-link"><img src="product-images/ariatbump.avif" alt="Ariat Bump Leather Belt" class="product-image"></a>
+          <h3 class="product-title"><a href="#">Ariat Bump Leather Belt</a></h3>
+          <p class="product-brand">GRIFS WESTERN</p>
+          <p class="product-price">$54.99</p>
+          <span class="product-swatch" style="background-image:url('product-images/ariatbump.avif')"></span>
+        </article>
+
+        <article class="product-card">
+          <a href="#" class="product-image-link"><img src="product-images/montanabuckle.avif" alt="Montana Silversmiths Belt Buckle" class="product-image"></a>
+          <h3 class="product-title"><a href="#">Montana Silversmiths Belt Buckle</a></h3>
+          <p class="product-brand">GRIFS WESTERN</p>
+          <p class="product-price">$49.99</p>
+          <span class="product-swatch" style="background-image:url('product-images/montanabuckle.avif')"></span>
+        </article>
+
+        <article class="product-card">
+          <a href="#" class="product-image-link"><img src="product-images/ariatwallet-square.avif" alt="Ariat Rodeo Wallet" class="product-image"></a>
+          <h3 class="product-title"><a href="#">Ariat Rodeo Wallet</a></h3>
+          <p class="product-brand">GRIFS WESTERN</p>
+          <p class="product-price">$57.99</p>
+          <span class="product-swatch" style="background-image:url('product-images/ariatwallet-square.avif')"></span>
+        </article>
+
+        <article class="product-card">
+          <a href="#" class="product-image-link"><img src="product-images/codyjameswallet-square.avif" alt="Cody James Croc Embossed Wallet" class="product-image"></a>
+          <h3 class="product-title"><a href="#">Cody James Croc Embossed Wallet</a></h3>
+          <p class="product-brand">GRIFS WESTERN</p>
+          <p class="product-price">$49.99</p>
+          <span class="product-swatch" style="background-image:url('product-images/codyjameswallet-square.avif')"></span>
+        </article>
+
+        <article class="product-card">
+          <a href="#" class="product-image-link"><img src="product-images/ostrichbelt.avif" alt="Cody James Ostrich Print Belt" class="product-image"></a>
+          <h3 class="product-title"><a href="#">Cody James Ostrich Print Belt</a></h3>
+          <p class="product-brand">GRIFS WESTERN</p>
+          <p class="product-price">$64.99</p>
+          <span class="product-swatch" style="background-image:url('product-images/ostrichbelt.avif')"></span>
+        </article>
+
+        <article class="product-card">
+          <a href="#" class="product-image-link"><img src="product-images/ponderosahat.avif" alt="Cody James Ponderosa Cowboy Hat" class="product-image"></a>
+          <h3 class="product-title"><a href="#">Cody James Ponderosa Cowboy Hat</a></h3>
+          <p class="product-brand">GRIFS WESTERN</p>
+          <p class="product-price">$59.99</p>
+          <span class="product-swatch" style="background-image:url('product-images/ponderosahat.avif')"></span>
+        </article>
+
+        <article class="product-card">
+          <a href="#" class="product-image-link"><img src="product-images/ruidosahat.avif" alt="Cody James Ruidosa Cowboy Hat" class="product-image"></a>
+          <h3 class="product-title"><a href="#">Cody James Ruidosa Cowboy Hat</a></h3>
+          <p class="product-brand">GRIFS WESTERN</p>
+          <p class="product-price">$99.99</p>
+          <span class="product-swatch" style="background-image:url('product-images/ruidosahat.avif')"></span>
+        </article>
+
+        <article class="product-card">
+          <a href="#" class="product-image-link"><img src="product-images/resistolhat.avif" alt="Resistol Fur Felt Cowboy Hat" class="product-image"></a>
+          <h3 class="product-title"><a href="#">Resistol Fur Felt Cowboy Hat</a></h3>
+          <p class="product-brand">GRIFS WESTERN</p>
+          <p class="product-price">$379.99</p>
+          <span class="product-swatch" style="background-image:url('product-images/resistolhat.avif')"></span>
+        </article>
+
+        <article class="product-card">
+          <a href="#" class="product-image-link"><img src="product-images/georgestraithat.avif" alt="George Strait by Resistol &quot;All My Ex&#39;s&quot; Cowboy Hat" class="product-image"></a>
+          <h3 class="product-title"><a href="#">George Strait by Resistol &ldquo;All My Ex&rsquo;s&rdquo; Cowboy Hat</a></h3>
+          <p class="product-brand">GRIFS WESTERN</p>
+          <p class="product-price">$209.99</p>
+          <span class="product-swatch" style="background-image:url('product-images/georgestraithat.avif')"></span>
+        </article>
+
+        <article class="product-card">
+          <a href="#" class="product-image-link"><img src="product-images/stetsonhat.avif" alt="Stetson Seminole Felt Cowboy Hat" class="product-image"></a>
+          <h3 class="product-title"><a href="#">Stetson Seminole Felt Cowboy Hat</a></h3>
+          <p class="product-brand">GRIFS WESTERN</p>
+          <p class="product-price">$179.99</p>
+          <span class="product-swatch" style="background-image:url('product-images/stetsonhat.avif')"></span>
+        </article>
+
+      </div>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      const grid = document.getElementById('productGrid');
+      document.getElementById('productCount').textContent = grid.children.length;
+    })();
+
+    (function () {
+      const toggle = document.querySelector('.nav-toggle');
+      const menu = document.querySelector('.nav-menu');
+      toggle.addEventListener('click', () => {
+        const isOpen = menu.classList.toggle('open');
+        toggle.classList.toggle('open', isOpen);
+        toggle.setAttribute('aria-expanded', isOpen);
+      });
+    })();
+
+    (function () {
+      const filtersToggle = document.getElementById('filtersToggle');
+      const sidebar = document.getElementById('shopSidebar');
+      filtersToggle.addEventListener('click', () => {
+        const isOpen = sidebar.classList.toggle('open');
+        filtersToggle.setAttribute('aria-expanded', String(isOpen));
+      });
+    })();
+
+    (function () {
+      document.querySelectorAll('.filter-heading').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const list = btn.nextElementSibling;
+          const isOpen = btn.getAttribute('aria-expanded') === 'true';
+          btn.setAttribute('aria-expanded', String(!isOpen));
+          list.classList.toggle('collapsed', isOpen);
+        });
+      });
+    })();
+
+    (function () {
+      const grid = document.getElementById('productGrid');
+      document.querySelectorAll('.view-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.view-btn').forEach((b) => b.classList.remove('active'));
+          btn.classList.add('active');
+          grid.classList.toggle('list-view', btn.dataset.view === 'list');
+        });
+      });
+    })();
+
+    (function () {
+      const grid = document.getElementById('productGrid');
+      const select = document.getElementById('sort-select');
+      select.addEventListener('change', () => {
+        const cards = Array.from(grid.children);
+        const priceOf = (card) => parseFloat(card.querySelector('.product-price').textContent.replace('$', ''));
+        const titleOf = (card) => card.querySelector('.product-title').textContent.trim();
+
+        if (select.value === 'Price: Low to High') {
+          cards.sort((a, b) => priceOf(a) - priceOf(b));
+        } else if (select.value === 'Price: High to Low') {
+          cards.sort((a, b) => priceOf(b) - priceOf(a));
+        } else if (select.value === 'Alphabetical: A-Z') {
+          cards.sort((a, b) => titleOf(a).localeCompare(titleOf(b)));
+        }
+        cards.forEach((card) => grid.appendChild(card));
+      });
+    })();
+  </script>
+
+</body>
+</html>
